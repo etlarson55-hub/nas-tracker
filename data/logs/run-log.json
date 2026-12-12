@@ -1,5 +1,24 @@
 [
   {
+    "timestamp": "2026-12-12T06:51:31.477Z",
+    "version": "2.2.0",
+    "queriesPlanned": 9,
+    "queriesCompleted": 9,
+    "partial": false,
+    "creditsRemaining": 241,
+    "errors": [],
+    "drivesAccepted": 20,
+    "drivesSkipped": 266,
+    "skipReasons": {
+      "Retailer not accepted": 143,
+      "Retailer unlisted": 55,
+      "Price out of range": 52,
+      "No capacity detected in title": 10,
+      "Unrecognized drive model": 3,
+      "SMR/SSD": 3
+    }
+  },
+  {
     "timestamp": "2026-12-10T04:50:01.451Z",
     "version": "2.2.0",
     "queriesPlanned": 9,
@@ -1121,25 +1140,6 @@
       "Price out of range": 24,
       "Unrecognized drive model": 9,
       "SMR/SSD": 7
-    }
-  },
-  {
-    "timestamp": "2026-10-04T17:56:11.216Z",
-    "version": "2.2.0",
-    "queriesPlanned": 9,
-    "queriesCompleted": 9,
-    "partial": false,
-    "creditsRemaining": 52,
-    "errors": [],
-    "drivesAccepted": 20,
-    "drivesSkipped": 260,
-    "skipReasons": {
-      "Retailer unlisted": 75,
-      "Price out of range": 26,
-      "Retailer not accepted": 120,
-      "No capacity detected in title": 24,
-      "SMR/SSD": 6,
-      "Unrecognized drive model": 9
     }
   }
 ]
