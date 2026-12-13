@@ -1,5 +1,24 @@
 [
   {
+    "timestamp": "2026-12-13T05:27:00.068Z",
+    "version": "2.2.0",
+    "queriesPlanned": 9,
+    "queriesCompleted": 9,
+    "partial": false,
+    "creditsRemaining": 232,
+    "errors": [],
+    "drivesAccepted": 20,
+    "drivesSkipped": 260,
+    "skipReasons": {
+      "Retailer not accepted": 146,
+      "Retailer unlisted": 52,
+      "Price out of range": 41,
+      "No capacity detected in title": 11,
+      "Unrecognized drive model": 6,
+      "SMR/SSD": 4
+    }
+  },
+  {
     "timestamp": "2026-12-12T06:51:31.477Z",
     "version": "2.2.0",
     "queriesPlanned": 9,
@@ -1119,27 +1138,6 @@
       "Price out of range": 18,
       "Unrecognized drive model": 8,
       "SMR/SSD": 3
-    }
-  },
-  {
-    "timestamp": "2026-10-06T19:16:13.355Z",
-    "version": "2.2.0",
-    "queriesPlanned": 9,
-    "queriesCompleted": 8,
-    "partial": true,
-    "creditsRemaining": 44,
-    "errors": [
-      "Google \"WD Red Plus NAS internal hard drive CMR\" failed: We couldn't get valid results for this search. Please try again later."
-    ],
-    "drivesAccepted": 20,
-    "drivesSkipped": 224,
-    "skipReasons": {
-      "No capacity detected in title": 21,
-      "Retailer unlisted": 62,
-      "Retailer not accepted": 101,
-      "Price out of range": 24,
-      "Unrecognized drive model": 9,
-      "SMR/SSD": 7
     }
   }
 ]
